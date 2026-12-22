@@ -1,0 +1,6 @@
+{
+  "name": "Alex Hormozi — The Chalkboard (Unofficial Concept)",
+  "description": "Unofficial editorial concept homepage exploring Alex Hormozi's $100M frameworks with an interactive Value Equation Lab, chalk-drawn diagrams, and scaling roadmap builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
